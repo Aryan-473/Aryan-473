@@ -1,162 +1,90 @@
 {
-    "username": "Aryan-473",
-    "shortName": "ARYAN",
-    "role": "Full-stack Laravel developer for ERP & e-governance",
-    "location": "Thane, India",
-    "photo": "assets/photo.jpg",
-    "commits": [
-        {
-            "date": "2026-12-17",
-            "message": "feat: e-governance APIs at OASYS Cybernetics"
-        },
-        {
-            "date": "2026-12-14",
-            "message": "learn: scikit-learn models behind a PHP bridge"
-        },
-        {
-            "date": "2026-11-20",
-            "message": "ship: construction ERP — RBAC + Gantt scheduling"
-        },
-        {
-            "date": "2024-06-10",
-            "message": "init: first commit — Agro for Farmers (ML + IoT)"
-        }
-    ],
-    "stack": [
-        {
-            "name": "PHP",
-            "slug": "php"
-        },
-        {
-            "name": "Laravel",
-            "slug": "laravel"
-        },
-        {
-            "name": "MySQL",
-            "slug": "mysql"
-        },
-        {
-            "name": "JavaScript",
-            "slug": "javascript"
-        },
-        {
-            "name": "React",
-            "slug": "react"
-        },
-        {
-            "name": "Node.js",
-            "slug": "node.js"
-        },
-        {
-            "name": "Python",
-            "slug": "python"
-        },
-        {
-            "name": "Flask",
-            "slug": "flask"
-        },
-        {
-            "name": "Pandas",
-            "slug": "pandas"
-        },
-        {
-            "name": "NumPy",
-            "slug": "numpy"
-        },
-        {
-            "name": "scikit-learn",
-            "slug": "scikit-learn"
-        },
-        {
-            "name": "TensorFlow",
-            "slug": "tensorflow"
-        },
-        {
-            "name": "PyTorch",
-            "slug": "pytorch"
-        },
-        {
-            "name": "Docker",
-            "slug": "docker"
-        },
-        {
-            "name": "Git",
-            "slug": "git"
-        },
-        {
-            "name": "Linux",
-            "slug": "linux"
-        }
-    ],
-    "projects": [
-        {
-            "repo": "agro-for-farmers",
-            "link": "https://github.com/Aryan-473/agro-for-farmers",
-            "desc": "Crop recommendation portal blending a Random Forest model, ESP8266 field sensors and live weather data.",
-            "language": "PHP",
-            "tags": [
-                "ml",
-                "iot",
-                "mysql"
-            ]
-        },
-        {
-            "repo": "medi-chatbot",
-            "link": "https://github.com/Aryan-473/medi-chatbot",
-            "desc": "Symptom-to-disease healthcare chatbot pairing cosine similarity with a Random Forest classifier.",
-            "language": "Python",
-            "tags": [
-                "flask",
-                "nlp"
-            ]
-        },
-        {
-            "repo": "music-genre-classification",
-            "link": "https://github.com/Aryan-473/music-genre-classification",
-            "desc": "18-genre audio classifier: GridSearch-tuned SVM plus a Mel-spectrogram CNN, 81.17% test accuracy.",
-            "language": "Python",
-            "tags": [
-                "audio",
-                "pytorch",
-                "svm"
-            ]
-        },
-        {
-            "repo": "maharashtra-district-portal",
-            "link": "https://github.com/Aryan-473/maharashtra-district-portal",
-            "desc": "Interactive district map portal with GSAP animations and role-based authentication.",
-            "language": "PHP",
-            "tags": [
-                "laravel",
-                "inertia",
-                "gsap"
-            ]
-        }
-    ],
-    "links": [
-        {
-            "key": "instagram",
-            "label": "Instagram",
-            "slug": "instagram",
-            "href": "https://instagram.com/aryan-473"
-        },
-        {
-            "key": "github",
-            "label": "GitHub",
-            "slug": "github",
-            "href": "https://github.com/Aryan-473"
-        },
-        {
-            "key": "linkedin",
-            "label": "LinkedIn",
-            "slug": "linkedin",
-            "href": "https://www.linkedin.com/in/aryan-bane"
-        },
-        {
-            "key": "email",
-            "label": "Email",
-            "slug": "email",
-            "href": "mailto:aryanbone2003@gmail.com"
-        }
-    ]
+  "username": "Aryan-473",
+  "name": "ARYAN",
+  "role": "Software Developer",
+  "location": "Thane, India",
+  "photo": "profile/avatar.jpg.jpg",
+  "photoCrop": {
+    "left": 120,
+    "top": 60,
+    "width": 820,
+    "height": 820
+  },
+  "accent": {
+    "light": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+    "dark": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+  },
+  "about": [
+    {
+      "message": "build Laravel REST APIs for e-governance at OASYS",
+      "date": "now"
+    },
+    {
+      "message": "ship RBAC and Gantt scheduling for a construction ERP",
+      "date": "2025"
+    },
+    {
+      "message": "study B.E. Computer Science (AI & ML) at APSIT",
+      "date": "2022–2025"
+    },
+    {
+      "message": "start a diploma in Information Technology",
+      "date": "2019"
+    }
+  ],
+  "stack": [
+    "PHP",
+    "Laravel",
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "MySQL",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "TensorFlow",
+    "PyTorch",
+    "Keras",
+    "Flask",
+    "Git",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "Agro for Farmers",
+      "url": "https://github.com/Aryan-473/Agro-for-Farmers-Smart-Crop-recommendation-system-using-ML-and-IoT",
+      "description": "Crop recommendations from machine learning, IoT sensors and live weather data.",
+      "language": "PHP",
+      "tags": ["ML", "IoT", "ESP8266"]
+    },
+    {
+      "name": "Healthcare Chatbot",
+      "url": "https://github.com/Aryan-473/Healthcare-Chatbot",
+      "description": "A Flask chatbot that predicts diseases from the symptoms you describe.",
+      "language": "Python",
+      "tags": ["Flask", "scikit-learn"]
+    },
+    {
+      "name": "Music Genre Classification",
+      "url": "https://github.com/Aryan-473/Music-Genre-Classification",
+      "description": "Classifies Indian and global music genres with an SVM and a CNN.",
+      "language": "Python",
+      "tags": ["Librosa", "PyTorch", "Docker"]
+    },
+    {
+      "name": "E-Commerce",
+      "url": "https://github.com/Aryan-473/E-Commerce",
+      "description": "An online store web application built with PHP.",
+      "language": "PHP",
+      "tags": ["Web", "MySQL"]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/Aryan-473",
+    "linkedin": "",
+    "email": "aryanbone2003@gmail.com"
+  },
+  "hideLanguages": ["Jupyter Notebook"]
 }

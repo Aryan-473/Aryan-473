@@ -1,18 +1,17 @@
 {
-  "name": "aryan-473-profile-cards",
+  "name": "profile-cards",
   "private": true,
-  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
-    "build": "npm run fetch && npm run render",
-    "preview": "node profile/preview.mjs"
+    "check": "node profile/check.mjs",
+    "preview": "node profile/preview.mjs --serve"
   },
   "dependencies": {
-    "@fontsource/jetbrains-mono": "5.1.1",
-    "sharp": "0.33.5",
-    "simple-icons": "13.21.0",
-    "subset-font": "2.3.0"
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
   }
 }
