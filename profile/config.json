@@ -11,8 +11,20 @@
     "height": 820
   },
   "accent": {
-    "light": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-    "dark": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    "light": [
+      "#F1E2DD",
+      "#F7C6BF",
+      "#F08A80",
+      "#E1141A",
+      "#9A0B10"
+    ],
+    "dark": [
+      "#24100F",
+      "#5A0D12",
+      "#9A1218",
+      "#E1141A",
+      "#FF5A5E"
+    ]
   },
   "about": [
     {
@@ -56,28 +68,42 @@
       "url": "https://github.com/Aryan-473/Agro-for-Farmers-Smart-Crop-recommendation-system-using-ML-and-IoT",
       "description": "Crop recommendations from machine learning, IoT sensors and live weather data.",
       "language": "PHP",
-      "tags": ["ML", "IoT", "ESP8266"]
+      "tags": [
+        "ML",
+        "IoT",
+        "ESP8266"
+      ]
     },
     {
       "name": "Healthcare Chatbot",
       "url": "https://github.com/Aryan-473/Healthcare-Chatbot",
       "description": "A Flask chatbot that predicts diseases from the symptoms you describe.",
       "language": "Python",
-      "tags": ["Flask", "scikit-learn"]
+      "tags": [
+        "Flask",
+        "scikit-learn"
+      ]
     },
     {
       "name": "Music Genre Classification",
       "url": "https://github.com/Aryan-473/Music-Genre-Classification",
       "description": "Classifies Indian and global music genres with an SVM and a CNN.",
       "language": "Python",
-      "tags": ["Librosa", "PyTorch", "Docker"]
+      "tags": [
+        "Librosa",
+        "PyTorch",
+        "Docker"
+      ]
     },
     {
       "name": "E-Commerce",
       "url": "https://github.com/Aryan-473/E-Commerce",
       "description": "An online store web application built with PHP.",
       "language": "PHP",
-      "tags": ["Web", "MySQL"]
+      "tags": [
+        "Web",
+        "MySQL"
+      ]
     }
   ],
   "links": {
@@ -86,5 +112,7 @@
     "linkedin": "",
     "email": "aryanbone2003@gmail.com"
   },
-  "hideLanguages": ["Jupyter Notebook"]
+  "hideLanguages": [
+    "Jupyter Notebook"
+  ]
 }
